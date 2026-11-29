@@ -1,3 +1,7 @@
+package com.cityexplorer.catalog;
+
+import com.cityexplorer.model.Venue;
+
 import java.io.IOException;
 import java.io.PrintStream;
 import java.nio.ByteBuffer;

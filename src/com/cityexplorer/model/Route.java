@@ -1,3 +1,7 @@
+package com.cityexplorer.model;
+
+import com.cityexplorer.catalog.Catalog;
+
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
@@ -19,7 +23,7 @@ public final class Route {
         this(routeID, origin, destination, Math.round(estimatedTimeHours * 60), totalDistanceKm, venues);
     }
 
-    static Route withTravelMinutes(String routeID, String origin, Destination destination, int travelMinutes,
+    public static Route withTravelMinutes(String routeID, String origin, Destination destination, int travelMinutes,
                                   float totalDistanceKm, List<Venue> venues) {
         return new Route(routeID, origin, destination, travelMinutes, totalDistanceKm, venues);
     }

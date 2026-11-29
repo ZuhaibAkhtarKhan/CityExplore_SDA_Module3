@@ -36,3 +36,4 @@ V028 | Melody Grill Stall | An evening food stall serving grilled snacks. | 09:0
 V029 | G-9 Bicycle Rental | A rental shop offering bicycles and basic gear. | 08:00-03:00 | Sports,Recreation | 4.3 | other-vendor |
 V030 | F-10 Tea and Sweets | A tea shop with biscuits and traditional sweets. | 07:00-02:00 | Food,Tea | 4.3 | other-vendor |
 V031 | Ayan Gardens | Nice Chai here | 07:00-11:00 | Food,Chai | 0.0 | demo-vendor | 
+v034 | Raju | Food | 07:00-12:00 | Spicy,Pasta | 0.0 | demo-vendor | 

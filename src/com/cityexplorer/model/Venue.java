@@ -1,3 +1,5 @@
+package com.cityexplorer.model;
+
 import java.time.LocalTime;
 import java.time.ZoneId;
 import java.time.format.DateTimeFormatter;
@@ -51,19 +53,19 @@ public final class Venue {
         return name;
     }
 
-    String getDescription() {
+    public String getDescription() {
         return description;
     }
 
-    String getOpeningHours() {
+    public String getOpeningHours() {
         return openingHours;
     }
 
-    List<String> getImageUrls() {
+    public List<String> getImageUrls() {
         return imageUrls;
     }
 
-    float getAverageRating() {
+    public float getAverageRating() {
         return averageRating;
     }
 
@@ -75,7 +77,7 @@ public final class Venue {
         return getVenueDetails(currentLocalTime());
     }
 
-    String getVenueDetails(LocalTime now) {
+    public String getVenueDetails(LocalTime now) {
         return String.format(Locale.ROOT,
                 "%s (%s)%n%s%nCategories: %s%nImages: %s%nHours: %s%nRating: %.1f/5%nStatus: %s",
                 name, venueID, description, String.join(", ", interestCategories),
@@ -121,11 +123,11 @@ public final class Venue {
         return isOpenAt(currentLocalTime());
     }
 
-    static LocalTime currentLocalTime() {
+    public static LocalTime currentLocalTime() {
         return LocalTime.now(ISLAMABAD);
     }
 
-    boolean isOpenAt(LocalTime now) {
+    public boolean isOpenAt(LocalTime now) {
         boolean afterOpening = !now.isBefore(opensAt);
         boolean beforeClosing = now.isBefore(closesAt);
         if (closesAt.isBefore(opensAt)) {

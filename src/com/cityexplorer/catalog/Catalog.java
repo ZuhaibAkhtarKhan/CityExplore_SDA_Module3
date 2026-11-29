@@ -1,3 +1,9 @@
+package com.cityexplorer.catalog;
+
+import com.cityexplorer.model.Destination;
+import com.cityexplorer.model.Route;
+import com.cityexplorer.model.Venue;
+
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.PrintStream;
@@ -14,12 +20,12 @@ import java.util.Map;
 import java.util.Set;
 import java.util.function.Consumer;
 
-final class Catalog {
+public final class Catalog {
     private final VenueFile venueFile;
     private final Map<String, Destination> destinations = new LinkedHashMap<>();
     private final Map<String, List<Route>> routesByOrigin = new LinkedHashMap<>();
 
-    Catalog(Path venuePath, Path destinationFile, Path routeFile, PrintStream errors) {
+    public Catalog(Path venuePath, Path destinationFile, Path routeFile, PrintStream errors) {
         venueFile = new VenueFile(venuePath, errors);
         loadRows(destinationFile, this::loadDestination, errors);
         if (!destinations.isEmpty()) {
@@ -30,31 +36,31 @@ final class Catalog {
         }
     }
 
-    List<Venue> venues() {
+    public List<Venue> venues() {
         return venueFile.venues();
     }
 
-    List<Venue> vendorVenues() {
+    public List<Venue> vendorVenues() {
         return venueFile.vendorVenues();
     }
 
-    List<Destination> destinations() {
+    public List<Destination> destinations() {
         return new ArrayList<>(destinations.values());
     }
 
-    boolean hasVenueId(String id) {
+    public boolean hasVenueId(String id) {
         return venueFile.idInUse(id);
     }
 
-    void addVenue(Venue venue) throws IOException {
+    public void addVenue(Venue venue) throws IOException {
         venueFile.add(venue);
     }
 
-    void updateVendorVenue(Venue venue, String value, boolean updateHours) throws IOException {
+    public void updateVendorVenue(Venue venue, String value, boolean updateHours) throws IOException {
         venueFile.update(venue, value, updateHours);
     }
 
-    void deleteVendorVenue(Venue venue) throws IOException {
+    public void deleteVendorVenue(Venue venue) throws IOException {
         venueFile.delete(venue);
         for (List<Route> routes : routesByOrigin.values()) {
             routes.removeIf(route -> route.includesVenue(venue));
@@ -62,7 +68,7 @@ final class Catalog {
         routesByOrigin.values().removeIf(List::isEmpty);
     }
 
-    List<String> origins() {
+    public List<String> origins() {
         List<String> names = new ArrayList<>();
         for (List<Route> routes : routesByOrigin.values()) {
             names.add(routes.get(0).getOrigin());
@@ -71,15 +77,15 @@ final class Catalog {
         return names;
     }
 
-    List<Route> routesFrom(String origin) {
+    public List<Route> routesFrom(String origin) {
         return routesByOrigin.getOrDefault(key(origin), Collections.emptyList());
     }
 
-    static String key(String value) {
+    public static String key(String value) {
         return value.trim().replaceAll("\\s+", " ").toLowerCase(Locale.ROOT);
     }
 
-    static List<String> categories(String value) {
+    public static List<String> categories(String value) {
         Map<String, String> unique = new LinkedHashMap<>();
         for (String part : value.split(",")) {
             String category = part.trim();
