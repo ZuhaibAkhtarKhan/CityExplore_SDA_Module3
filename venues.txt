@@ -1,0 +1,38 @@
+# Venue ID | Name | Description | Hours | Categories | Rating | Owner | Image URLs
+# These demo vendor listings include shops, food venues, and natural spots.
+# Categories and image URLs are comma-separated. Hours use HH:mm-HH:mm.
+# Owner demo-vendor makes a venue editable from the Vendor portal.
+# Deleted venue IDs are retained in comments so their routes stay inactive.
+V001 | Quetta Chai | A tea shop serving doodh patti and parathas in Blue Area. | 10:00-19:00 | Food,Tea,Culture | 4.6 | demo-vendor |
+V002 | Saidpur Spring | A vendor-listed freshwater spring and rest stop near Saidpur. | 09:00-21:00 | Outdoors,Nature,History | 4.4 | demo-vendor |
+V003 | Margalla Waterfall | A vendor-listed waterfall viewpoint with a short walking approach. | 06:00-22:00 | Outdoors,Nature,Recreation | 4.5 | other-vendor |
+
+# Additional demo listings. Hours and ratings are illustrative.
+V004 | Pine Ridge Lookout | A hillside viewpoint with benches beside a pine grove. | 07:00-22:00 | Outdoors,Scenery | 4.6 | other-vendor |
+V005 | Hilltop Chai Stall | A roadside stall serving tea near a hilltop viewpoint. | 07:00-01:00 | Food,Tea,Scenery | 4.5 | other-vendor |
+V006 | Rawal Lakeside Picnic Deck | A waterside picnic stop with seating and shade. | 08:00-23:00 | Outdoors,Recreation | 4.4 | other-vendor |
+V007 | Shakarparian Snack Kiosk | A kiosk selling snacks and cold drinks near the walking paths. | 06:00-22:00 | Food,Outdoors | 4.5 | other-vendor |
+V008 | Rose Garden Plant Stall | A plant stall offering flowers and small potted plants. | 06:30-21:00 | Shopping,Nature | 4.3 | other-vendor |
+V009 | Fossil Learning Studio | A small venue with sample fossils and educational displays. | 09:30-17:00 | Science,Education | 4.5 | other-vendor |
+V010 | Heritage Craft Workshop | A workshop featuring traditional crafts and demonstrations. | 10:00-18:30 | History,Culture,Art | 4.6 | other-vendor |
+V011 | Capital Canvas Studio | An art studio that offers drawing and painting sessions. | 10:00-19:30 | Art,Culture | 4.5 | other-vendor |
+V012 | Quiet Corner Bookshop | A bookshop with a reading area and shelves of local titles. | 08:00-20:00 | Shopping,Education | 4.4 | other-vendor |
+V013 | Old City Photo Room | A small exhibit of photographs and historical street scenes. | 10:00-23:30 | History,Art | 4.4 | other-vendor |
+V014 | Blue Area Event Hall | A venue for small exhibitions and community events. | 06:00-22:30 | Events,Art | 4.4 | other-vendor |
+V015 | Capital Climbing Gym | An indoor climbing space with beginner sessions. | 05:00-20:00 | Sports,Recreation | 4.7 | other-vendor |
+V016 | Trailside Juice Bar | A juice and snack stop near a trail entrance. | 05:00-20:00 | Food,Hiking | 4.6 | other-vendor |
+V017 | Oak Hollow Spring | A vendor-listed spring viewpoint beside a wooded trail. | 06:00-19:00 | Nature,Hiking | 4.5 | other-vendor |
+V018 | Fern Gully Waterfall | A vendor-listed waterfall lookout in a wooded ravine. | 07:00-22:00 | Nature,Scenery | 4.4 | other-vendor |
+V019 | Cave Road Tea Hut | A tea hut for visitors taking a break near the cave trail. | 05:00-02:00 | Food,Tea,Hiking | 4.5 | other-vendor |
+V020 | Nurpur Breakfast Stall | A breakfast stall serving tea, flatbread, and eggs. | 09:00-17:30 | Food,Tea | 4.6 | other-vendor |
+V021 | Railway Heritage Cafe | A railway-themed cafe with photographs and light meals. | 04:00-02:00 | Food,History | 4.5 | other-vendor |
+V022 | Golra Pottery Shop | A small shop selling mugs and hand-painted pottery. | 11:00-00:30 | Shopping,Art | 4.4 | other-vendor |
+V023 | F-8 Shawarma Counter | A takeaway counter serving shawarma and snacks. | 11:00-23:30 | Food | 4.2 | other-vendor |
+V024 | Jinnah Market Stationery | A shop selling stationery, journals, and art supplies. | 10:00-01:00 | Shopping,Art | 4.4 | other-vendor |
+V025 | F-7 Community Bakery | A neighborhood bakery serving bread and pastries. | 09:00-02:00 | Food,Shopping | 4.4 | other-vendor |
+V026 | F-6 Late-Night Diner | A small late-night venue serving snacks and hot drinks. | 07:00-01:30 | Food,Tea | 4.3 | other-vendor |
+V027 | Aabpara Fruit Cart | A vendor stall selling seasonal fruit. | 08:00-03:00 | Food,Shopping | 4.3 | other-vendor |
+V028 | Melody Grill Stall | An evening food stall serving grilled snacks. | 09:00-23:00 | Food | 4.2 | other-vendor |
+V029 | G-9 Bicycle Rental | A rental shop offering bicycles and basic gear. | 08:00-03:00 | Sports,Recreation | 4.3 | other-vendor |
+V030 | F-10 Tea and Sweets | A tea shop with biscuits and traditional sweets. | 07:00-02:00 | Food,Tea | 4.3 | other-vendor |
+V031 | Ayan Gardens | Nice Chai here | 07:00-11:00 | Food,Chai | 0.0 | demo-vendor | 

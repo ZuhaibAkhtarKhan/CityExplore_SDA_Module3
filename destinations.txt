@@ -1,0 +1,42 @@
+# Destination ID | Name | Description | Location | Interest categories | Sample rating
+# Categories are comma-separated. Ratings are illustrative.
+D001 | Pakistan Monument | A national monument overlooking Islamabad. | Shakarparian, Islamabad | History,Culture | 4.7
+D002 | Faisal Mosque | A landmark mosque at the foot of the Margalla Hills. | E-8, Islamabad | Architecture,Culture | 4.8
+D003 | Lok Virsa Museum | Explore exhibits about Pakistan's cultural heritage. | Shakarparian, Islamabad | Culture,History | 4.6
+D004 | Saidpur Village | Walk through a historic village near the Margalla Hills. | Saidpur, Islamabad | History,Outdoors | 4.4
+D005 | Fatima Jinnah Park | Spend time on walking paths and open lawns. | F-9, Islamabad | Outdoors,Recreation | 4.5
+D006 | Daman-e-Koh | Visit a viewpoint overlooking the city. | Margalla Hills, Islamabad | Outdoors,Scenery | 4.6
+D007 | Pir Sohawa | Explore a hilltop area in the Margalla Hills. | Margalla Hills | Outdoors,Scenery | 4.5
+D008 | Lake View Park | Visit a recreation area beside Rawal Lake. | Rawal Lake, Islamabad | Outdoors,Recreation | 4.4
+D009 | Rawal Lake | Take in lakeside scenery. | Islamabad | Outdoors,Scenery | 4.5
+D010 | Rawal Dam | Explore the area around the lake's dam. | Islamabad | Outdoors,Scenery | 4.3
+D011 | Shakarparian | Explore a wooded hill and its viewpoints. | Islamabad | Outdoors,Scenery | 4.5
+D012 | Rose and Jasmine Garden | Take a walk through a landscaped garden. | Shakarparian, Islamabad | Outdoors,Recreation | 4.3
+D013 | Pakistan Museum of Natural History | Explore exhibits on natural history. | Shakarparian, Islamabad | Science,Education | 4.5
+D014 | Pakistan Monument Museum | Learn about the country's history through exhibits. | Shakarparian, Islamabad | History,Education | 4.6
+D015 | National Art Gallery | Explore visual art exhibitions. | Islamabad | Art,Culture | 4.5
+D016 | National Library of Pakistan | Visit the national library. | Islamabad | Education,Architecture | 4.4
+D017 | National Archives of Pakistan | Explore a site associated with Pakistan's documentary heritage. | Islamabad | History,Education | 4.3
+D018 | Jinnah Convention Centre | See a major convention venue in the city. | Islamabad | Architecture,Events | 4.4
+D019 | Islamabad Sports Complex | Explore the city's major sports complex. | Islamabad | Sports,Recreation | 4.4
+D020 | Trail 3 | Hike one of the Margalla Hills trails. | Margalla Hills, Islamabad | Hiking,Outdoors | 4.7
+D021 | Trail 5 | Follow a walking route in the Margalla Hills. | Margalla Hills, Islamabad | Hiking,Outdoors | 4.6
+D022 | Trail 6 | Explore a trail in the Margalla Hills. | Margalla Hills, Islamabad | Hiking,Outdoors | 4.5
+D023 | Margalla Hills National Park | Explore the hills and their natural scenery. | Islamabad | Nature,Hiking | 4.7
+D024 | Shah Allah Ditta Caves | Explore a historic cave site near the Margalla Hills. | Shah Allah Ditta, Islamabad | History,Outdoors | 4.4
+D025 | Bari Imam Shrine | Visit a religious and cultural landmark. | Nurpur Shahan, Islamabad | Culture,History | 4.5
+D026 | Islamabad Club | See a private club and recreation landmark from the surrounding area. | Islamabad | Sports,Recreation | 4.3
+D027 | Golra Railway Museum | Explore exhibits on regional railway history. | Golra Sharif, Islamabad | History,Transport | 4.6
+D028 | Golra Sharif Shrine | Visit a religious and cultural landmark in Golra Sharif. | Islamabad | Culture,History | 4.5
+D029 | The Centaurus | Visit a commercial and shopping complex. | F-8, Islamabad | Shopping,Food | 4.4
+D030 | Safa Gold Mall | Explore a shopping complex in Jinnah Super Market. | F-7, Islamabad | Shopping,Food | 4.2
+D031 | Jinnah Super Market | Browse shops and dining around F-7 Markaz. | F-7, Islamabad | Shopping,Food | 4.4
+D032 | Super Market | Browse the commercial area around F-6 Markaz. | F-6, Islamabad | Shopping,Food | 4.4
+D033 | Aabpara Market | Explore a neighborhood market. | G-6, Islamabad | Shopping,Food | 4.3
+D034 | Melody Market | Browse local shops and food options. | G-6, Islamabad | Shopping,Food | 4.3
+D035 | Karachi Company | Explore the commercial area in G-9 Markaz. | G-9, Islamabad | Shopping,Food | 4.2
+D036 | F-10 Markaz | Explore a commercial area with shops and dining. | F-10, Islamabad | Shopping,Food | 4.3
+D037 | F-11 Markaz | Explore a neighborhood commercial area. | F-11, Islamabad | Shopping,Food | 4.2
+D038 | I-8 Markaz | Explore shops and restaurants in the I-8 sector. | I-8, Islamabad | Shopping,Food | 4.3
+D039 | G-10 Markaz | Browse a neighborhood commercial area. | G-10, Islamabad | Shopping,Food | 4.2
+D040 | G-11 Markaz | Browse shops and dining in the G-11 sector. | G-11, Islamabad | Shopping,Food | 4.2

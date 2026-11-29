@@ -1,0 +1,130 @@
+CITY EXPLORER
+SE-322 Software Design and Architecture
+Module 3 Implementation Report
+
+1. Console modules
+
+The Traveler portal supports venue browsing, destination search, and
+route recommendations. The Vendor portal lets a demo vendor view, add,
+update, and delete its assigned venues. The vendor starts with V001 and
+V002. Portal selection is a demo role switch without authentication.
+A venue is a listing submitted by a vendor. It can be a tea shop,
+food stall, waterfall, spring, or any other place a vendor lists.
+Destinations are the separate catalog of places travelers select
+as the endpoint of a route. The demo includes 30 vendor listings.
+
+The Traveler menu has Browse destinations, Browse venues, Recommend
+routes, and Browse venues open now. Each browse screen lists all
+eligible entries on Enter and accepts a partial name or an ID to
+show the matching details. Browse venues open now searches only
+venues open at the start of the query. Hours use Islamabad local time. A schedule such as
+20:00-05:00 crosses midnight. Opening time is inclusive and closing
+time is exclusive.
+
+The Traveler portal searches destinations by ID or partial name,
+ignoring capitalization. Enter lists all options. When multiple items
+match, choose a specific name or ID. A single match shows its details.
+
+For route recommendations, enter a starting location, then select a
+destination. The app lists the interests found among those routes'
+venue stops. Enter comma-separated interests or leave the prompt blank
+to use fastest-first ranking. An unavailable interest can be corrected
+before continuing. The first ranked route is the recommendation; the
+remaining routes are alternatives.
+
+Vendor additions, description changes, hours changes, and deletions
+are saved to venues.txt. They are visible immediately to the Traveler
+and survive a restart. Deleting a venue requires confirmation and
+hides routes that use it as a stop. A deletion marker in venues.txt
+keeps those routes inactive on later runs. Retired venue IDs cannot
+be reused. A newly added venue appears in the venue catalog. Add route
+rows separately to include it as a stop.
+
+2. Design and Strategy pattern
+
+Venue, Destination, and Route follow the corresponding entities in the
+final Module 2 class diagram on page 11. Catalog loads destinations
+and routes, indexes routes by origin, and updates the route index
+when a venue is deleted. VenueFile loads venues and ownership, then
+saves vendor changes atomically. It detects changes from another
+app session before writing. Main coordinates the console workflows.
+
+Venue browsing passes a Predicate<Venue> to the shared browse workflow.
+It can accept every venue or select only those open at the time of the
+query.
+
+Route selection passes a Comparator<Route> to the sort operation.
+The fastest-first strategy sorts by travel minutes, distance, and
+route ID. With interests, the personalized strategy compares the
+number of distinct interest matches first, then applies the
+fastest-first ordering to ties. The strategies rank predefined
+routes using illustrative travel estimates.
+
+3. Build and run
+
+Open a terminal in the project folder. Use JDK 8 or later and keep
+the Java files and all three data files together.
+
+    javac *.java
+    java Main
+
+At the main menu, enter 1 for Traveler or 2 for Vendor. Enter 0 to
+return from a portal or exit from the main menu. Type :back to cancel
+an in-progress prompt.
+
+The destination catalog may be named destinations.txt or
+destination.txt. Each row has these fields separated by vertical bars.
+
+    ID | Name | Description | Location | Categories | Rating
+
+Each venues.txt row has these fields.
+
+    ID | Name | Description | Hours | Categories | Rating | Owner | Image URLs
+
+Use HH:mm-HH:mm for hours and commas between categories or image URL
+entries. Image URLs and categories may be empty. Owner demo-vendor
+allows the Vendor portal to change that venue. If the file contains
+an invalid row, correct it and restart before making vendor edits.
+
+The routes.txt format is as follows.
+
+    ID | Origin | Destination ID | Minutes | Kilometres | Venue IDs
+
+Categories and ordered venue IDs use commas. Use unique IDs, ratings
+from 0 to 5, and positive travel minutes and distances. Destination
+and venue IDs on a route must refer to existing entries. Edit the
+files and restart to reload them. UTF-8 text, blank lines, and lines
+starting with # are supported.
+
+To use different data files, run:
+
+    java Main path/to/routes.txt path/to/destinations.txt path/to/venues.txt
+
+Invalid rows produce warnings with their line numbers. Valid rows
+remain available. A missing route catalog leaves venue browsing and
+destination search usable.
+
+4. Verification
+
+- Java 8-compatible compilation completed with lint checks enabled.
+- The console displayed all 40 destinations and 8,011 sample routes.
+  Each of the 50 origins had routes to all 40 destinations.
+- Vendor add, view, update, delete, duplicate ID checks, and rejection
+  of an unassigned venue were verified. Canceling deletion preserved
+  the venue. Confirming deletion hid dependent routes. Additions,
+  updates, deletions, and route visibility were checked after restart.
+  A stale session was prevented from overwriting a newer change.
+- Opening, closing, and overnight boundaries were verified.
+- Destination, venue, and open-only search, unavailable interests,
+  cancellation, fastest-first ranking, interest-based ranking, and
+  deterministic tie ordering were verified.
+- Missing files, invalid rows, and UTF-8 files with byte-order marks
+  were tested. The console could still use valid catalog rows.
+
+5. Integrated demonstration
+
+In Vendor, edit the description of V001. Switch to Traveler and
+browse venues and enter V001 to see the update. Browse destinations
+and search for Pakistan Monument, then
+request routes from Blue Area to D001. Enter Culture to see the
+interest-based recommendation or leave it blank for the fastest route.
